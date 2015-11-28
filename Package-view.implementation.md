@@ -1,7 +1,7 @@
-Ce package contient le Main qui affiche la fenêtre javafx que vous aurez à l'écran. 
+# Ce package contient le Main qui affiche la fenêtre javafx que vous aurez à l'écran. 
 
-## Les éléments graphiques du projet FreeKraken
-Chaque éléments graphiques que vous pourrez voir dans la fenêtre javafx de l'application est définis dans ce package.
+## Les éléments graphiques
+Chaque éléments graphiques que vous pourrez voir dans la fenêtre de l'application est définis dans ce package.
 
 **UnaryGraphiqueExpression:** Ici on définis le format visuel d'une expression unaire (factoriel, racine carrée..).
 L'on remarque que le constructeur de cette classe possède les paramètres _decoOpen_ et _decoClose_ respectivement la décoration préfixé à l'expression, la décoration suffixé à l'expression.
