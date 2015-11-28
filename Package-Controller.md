@@ -8,4 +8,5 @@ Vous trouverez dans ce pakage les classes qui définissent les méthodes de gest
 ### *DragAndDropManager
 Vous trouverez dans ce pakage les classes qui définissent les méthodes de gestion des événements souris pour le DragAndDrop en fonction des éléments graphiques ainsi BinaryMouseEventManager définis la gestion des événements souris pour les expressions binaire. Chacune de ces classes implémente la classe abstraite DragAndDropManager.
 
-La classe DragAndDropMemory sert de mémoire cache pendant le DragAndDrop de nos expressions.
+La classe (static) DragAndDropMemory sert de mémoire cache pendant le DragAndDrop de nos expressions. 
+Exemple: lors d'un DragAndDrop de A sur B, les informations relatives aux objets A et B sont stockées dans ce fichier static, afin d'assurer que le DragAndDrop se passe comme prévu.
