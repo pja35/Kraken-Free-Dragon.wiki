@@ -23,3 +23,19 @@ Une expression binaire est formée de deux expressions séparé par un opérateu
 
 **ChoiceContextMenu:**
 
+
+
+
+**Responsive:** Ce package contient également deux fichiers css nommée: cssSmall.fxml et cssLarge.fxml.
+Ces deux fichiers contiennent simplement le css de l'application. En fonction de la taille de l'écran de l'utilisateur, et de façon dynamique, la feuille css correspondante est chargée par la fonction: 
+
+`primaryStage.widthProperty().addListener(e -> {`
+
+           `if(primaryStage.getWidth() < 600) {`
+            	`scene.getStylesheets().clear();`
+            	`scene.getStylesheets().add(getClass().getResource("cssSmall.fxml").toExternalForm()); `
+            `}else {`
+            	`scene.getStylesheets().clear();`
+            	`scene.getStylesheets().add(getClass().getResource("cssLarge.fxml").toExternalForm()); `
+            `}`
+        `});`
