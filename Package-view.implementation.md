@@ -1,0 +1,1 @@
+Ce package contient le Main qui affiche la fenêtre javafx que vous aurez à l'écran.  
