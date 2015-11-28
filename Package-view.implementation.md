@@ -40,4 +40,4 @@ Ces deux fichiers contiennent simplement le css de l'application. En fonction de
             `}`
         `});`
 
-Cette fonction surveille constamment tout changement de taille de la fenêtre.
+Cette fonction surveille constamment tout changement de taille de la fenêtre et ajuste le css si nécessaire.
