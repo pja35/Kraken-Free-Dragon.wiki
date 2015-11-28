@@ -10,6 +10,14 @@ Par exemple: l'opération factoriel se représente seulement avec un ! à la fin
 
 De plus le paramètre _orientation_ spécifie, comme le nom l'indique, l'orientation de l'expression. Une fraction sera représenté verticalement alors qu'une addition sera horizontal.
 
+**PrimaryGraphiqueExpression:**Ici on définis le format visuel d'une expression primaire, c'est en quelque sorte un littéral ( 'a', 'bu'..).
+Cette PrimaryGraphiqueExpression servira de "brique de base" à la construction d'autre expression plus complexe.
+
+ex: `a + b` est une expression binaire formé de deux expressions binaire 'a' et 'b' et de l'opérateur '+' 
+
 **BinaryGraphiqueExpression:**Ici on définis le format visuel d'une expression binaire (addition, soustraction..).
 
 Le paramètre orientation d'une expression binaire à la même fonctionnalité que pour l'expression unaire. 
+Une expression binaire est formée de deux expressions séparé par un opérateur, les expressions peuvent être primaire, unaire ou même binaire.
+
+
