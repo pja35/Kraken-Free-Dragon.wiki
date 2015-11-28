@@ -27,7 +27,7 @@ Une expression binaire est formée de deux expressions séparé par un opérateu
 
 
 **Responsive:** Ce package contient également deux fichiers css nommée: cssSmall.fxml et cssLarge.fxml.
-Ces deux fichiers contiennent simplement le css de l'application. En fonction de la taille de l'écran de l'utilisateur, et de façon dynamique, la feuille css correspondante est chargée par la fonction: 
+Ces deux fichiers contiennent simplement le css de l'application. En fonction de la taille de l'écran de l'utilisateur, ou redimensionnement de la fenêtre, la feuille css correspondante est chargée par la fonction: 
 
 `primaryStage.widthProperty().addListener(e -> {`
 
@@ -39,3 +39,5 @@ Ces deux fichiers contiennent simplement le css de l'application. En fonction de
             	`scene.getStylesheets().add(getClass().getResource("cssLarge.fxml").toExternalForm()); `
             `}`
         `});`
+
+Cette fonction surveille constamment tout changement de taille de la fenêtre.
