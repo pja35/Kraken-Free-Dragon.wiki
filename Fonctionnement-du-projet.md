@@ -56,3 +56,49 @@ Soit la règle n°3 : "(A + B)*C => A*C + B*C"
 
 Ces règles peuvent s'appliquer à partir de n'importe quel nœud de l'arbre, tant que l'expression issue de ce nœud correspond bien au modèle d'entrée de la règle.
 
+Enfin, il est important de noter que chaque règle est associée avec un type de règle : ce type est utile lors de l'utilisation de l'interface, pour départager, par exemple, quelle règle s'applique à la pression d'un clic gauche, ou d'un clic droit.
+
+La grammaire
+-
+
+Afin de ne pas avoir à rentrer dans le code la liste des règles ainsi que les formules que l'on manipule, l'équipe à développé un outil de parsing en utilisant JavaCC. Ce dernier permet de lire directement depuis un flux de caractère une liste d'opérateurs, qui une fois interprétés, permettent de lire une liste d'expressions et de règles qui utilisent ces opérateurs.
+
+Si vous ne connaissez pas le parsing, la partie suivante risque d'être difficile à comprendre. Nous vous conseillons de vous renseigner avant de progresser plus loin.
+
+Le projet rend disponible dans le package model.initialisation un parseur permettant de lire une liste d'opérateur (voir [ici](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Guide-d'utilisation-des-fichiers-de-configurations-%28.cfg%29) pour la syntaxe exacte). On appelle la grammaire permettant la compréhension de ce fichier G1, ou grammaire n°1.
+
+C'est grâce à cette liste (contenue dans un fichier texte) que nous générons G2, la grammaire n°2.
+
+Il est important de comprendre pourquoi il y a deux grammaires différentes : la première lit les opérateurs que l'utilisateur souhaite utiliser ; la seconde utilise ces opérateurs pour lire des expressions complexes.
+
+Par exemple : utiliser le parseur G1 sur le fichier : 
+
+LITTERAL primaire $"([a+z])+"
+PLUS binaire "+" 1
+
+Va générer un parser G2 capable de reconnaître une infinité d'expression, comme : 
+- a + b
+- d
+- a + toto + baba
+- la + grammaire + fonctionne
+
+On combinant les bonnes définitions d'opérateurs, on est capable de créer le support nécessaire pour créer des systèmes aux règles complexes. (Voir les exemples si vous n'en être pas convaincus !)
+
+L'interface
+-
+
+L'objectif de cette partie est de vous expliquer comment fonctionne un programme qui se base sur le noyau de Kraken-Free-Dragon pour permettre la manipulation d'expressions à partir de règles.
+
+**L'initialisation**
+
+Le premier travail du programme est de se créer une liste de règles ainsi qu'une expression sur laquelle il va travailler. Que ce soit en écrivant en dur dans le programme, ou en les lisant à partir de fichiers textes (avec les outils décrits plus haut).
+
+**L'opération**
+
+Ensuite, le programme doit décider où et quand effectuer des modifications. La solution la plus évidente est de suivre les entrées de l'utilisateur. C'est ce que fait notre implémentation : elle attend les inputs de souris et choisit d'influencer l'arbre en fonction.
+
+**Le rafraichissement**
+
+Après avoir manipulé l'arbre, il est important d'en ré-afficher l'état.
+
+Pour plus de détails sur comment implémenter un programme sur le noyau, passer [ici](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Guide-de-d%C3%A9veloppement-d'une-impl%C3%A9mentation).
