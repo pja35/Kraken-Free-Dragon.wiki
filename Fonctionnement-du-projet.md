@@ -84,6 +84,8 @@ Va générer un parser G2 capable de reconnaître une infinité d'expression, co
 
 On combinant les bonnes définitions d'opérateurs, on est capable de créer le support nécessaire pour créer des systèmes aux règles complexes. (Voir les exemples si vous n'en être pas convaincus !)
 
+Pour des informations plus précises sur les packages présents dans le projet, voir [ici](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Package-model.initialisation).
+
 L'interface
 -
 
@@ -100,5 +102,7 @@ Ensuite, le programme doit décider où et quand effectuer des modifications. La
 **Le rafraichissement**
 
 Après avoir manipulé l'arbre, il est important d'en ré-afficher l'état.
+
+Pour plus de détails sur le code de l'implémentation, voir [ici](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Package-view.implementation) et [ici](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Package-Controller).
 
 Pour plus de détails sur comment implémenter un programme sur le noyau, passer [ici](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Guide-de-d%C3%A9veloppement-d'une-impl%C3%A9mentation).
