@@ -38,7 +38,7 @@ Afin de pouvoir modifier l'arbre précédemment défini, on se propose l'objet m
 Cet objet représente une règle qui s'applique sur une arbre. Voici son fonctionnement : 
 1. La règle possède un modèle d'entrée : il s'agit d'une expression sous forme d'arbre qui sert de modèle à tout arbre sur lequel on veut appliquer la règle. Par exemple, dans la règle : "1 + 1 => 2", "1 + 1" est le modèle. Tout arbre soumis à cette règle doit donc être réductible à l'arbre "1 + 1".
 2. La règle possède ensuite un modèle de sortie : il s'agit d'une autre expression donnant le résultat de la règle. Par exemple, dans la règle "1 + 1 => 2", "2" est le modèle de sortie.
-3. Afin de rendre les règles intéressantes, on se donne un nouveau type d'expression primaire : le type EXPRESSION. Ce type est très spécial puisqu'il permet d'englober des sous arbres lors de l'application de règles. Par exemple, dans la règle "A + A => 2*A", les modèles d'entrée "A + A" et de sortie "2*A" utilisent tout deux le primaire de type EXPRESSION "A". Il permet de rendre général l'utilisation des règles.
+3. Afin de rendre les règles intéressantes, on se donne un nouveau type d'expression primaire : le type EXPRESSION. Ce type est très spécial puisqu'il permet d'englober des sous arbres lors de l'application de règles. Par exemple, dans la règle "A + A => 2 x A", les modèles d'entrée "A + A" et de sortie "2 x A" utilisent tout deux le primaire de type EXPRESSION "A". Il permet de rendre général l'utilisation des règles.
 
 Exemples d'application de règles : 
 
@@ -46,13 +46,13 @@ Soit la règle n°1 : "1 + 1 => 2"
 - L'application de 1 sur "1 + 1" donne "2".
 - L'application de 1 sur "1 + 2" ne donne rien, car l'expression et le modèle d'entrée sont différents.
 
-Soit la règle n°2 : "A + A => 2 * A"
+Soit la règle n°2 : "A + A => 2 x A"
 - L'application de 2 sur "1 + 1" donne "2 * 1", avec A = "1"
-- L'application de 2 sur "(3 + 2) + (3 + 2)" donne "2 * (3 + 2)", avec A = "(3 + 2)"
+- L'application de 2 sur "(3 + 2) + (3 + 2)" donne "2 x (3 + 2)", avec A = "(3 + 2)"
 - L'application de 2 sur "(3 + 2) + (4 + 9)" ne donne rien, car A ne peut pas être "(3 + 2)" et "(4 + 9)" à la fois
 
-'Soit la règle n°3 : "(A + B)*C => A*C + B*C"'
-- 'L'application de 3 sur "(9 + (4 + 3))*65" donne "9*65 + (4 + 3)*65" avec A = "9", B = "(4 + 3)" et C = "65"'
+Soit la règle n°3 : "(A + B) x C => A x C + B x C"
+- L'application de 3 sur "(9 + (4 + 3)) x 65" donne "9 x 65 + (4 + 3 ) x 65" avec A = "9", B = "(4 + 3)" et C = "65"
 
 Ces règles peuvent s'appliquer à partir de n'importe quel nœud de l'arbre, tant que l'expression issue de ce nœud correspond bien au modèle d'entrée de la règle.
 
