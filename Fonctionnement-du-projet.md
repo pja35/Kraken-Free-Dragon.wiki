@@ -9,4 +9,20 @@ Si vous savez déjà comment fonctionne le noyau et que vous voulez simplement s
 Le noyau
 -
 
-Le noyau a pour rôle de contenir et permettre la manipulation d'une formule sour la forme d'un arbre binaire. Ces arbres binaire
+Le noyau a pour rôle de contenir et permettre la manipulation d'une formule sous la forme d'un arbre binaire.
+
+Chaque nœud de cet arbre peut-être : 
+- Une expression primaire : un chiffre, une lettre
+- Une expression unaire : des parenthèses, un non logique
+- Une expression binaire : un plus, une barre de division
+
+Ce qui rend chacun de ces type d'expression unique est le nombre de sous expression que chacun contient. En effet : 
+- Une expression primaire ne contient pas de sous arbre
+- Une expression unaire contient un seul sous arbre
+- Une expression binaire contient deux sous arbre
+
+Ces différends types sont implémentés par les classes model.PrimaryExpression, model.UnaryExpression et model.BinaryExpression. Toutes ces classes implémentent la classe model.Expression.
+
+Sur ce modèle, on peut facilement représenter des objets complexes comme des équations ( 2 + 3 * sqrt ( 9 / 3^5 ) par exemple ), mais aussi et pourquoi pas des plateaux pour jouer au morpion.
+
+Afin de déterminer quelles expressions sont possible dans la durée de vie d'un programme, nous avons développé un outil permettant de lire des expressions sous le format texte. Pour cela, il est nécessaire de définir quels types d'opérateurs existe.
