@@ -10,7 +10,7 @@ Le noyau
 -
 
 
-***L'arbre***
+**L'arbre**
 
 
 Le noyau a pour rôle de contenir et permettre la manipulation d'une formule sous la forme d'un arbre binaire.
