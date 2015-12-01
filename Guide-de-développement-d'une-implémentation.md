@@ -9,7 +9,7 @@ Si vous souhaiter abandonner toute l'implémentation qui a été faite par notre
 - view.implementation (mais pas view)
 - controller
 
-Ces packages contienne un code d'exemple d'implémentation qui pourra vous être utile. Cependant, si vous souhaiter développer votre propre implémentation, il est nécessaire de les mettre de coté pour éviter tout conflit et alléger votre projet.
+Ces packages contienne un code d'exemple d'implémentation qui pourra vous être utile. Cependant, si vous souhaitez développer votre propre implémentation, il est nécessaire de les mettre de coté pour éviter tout conflit et alléger votre projet.
 
 2) Implémenter une view.GraphicExpressionFactory
 -
