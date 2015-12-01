@@ -30,6 +30,11 @@ Une expression générique peut s'écrire avec une lettre majuscule.
 A =(§left_click)=> A + 1  
 - L'opérateur =(§action)=> signifie que l'on remplace l'expression de gauche par celle de droite par le biais d'une certaine action.
 - L'opérateur <=(§action)=> signifie que l'on peut remplace l'expression de gauche par celle de droite par le biais d'une certaine action, ou l'inverse, c'est à dire qu'on peut remplacer celle de droite par celle de gauche par le biais de l'action décrite.
+Les actions possibles dans notre implémentation sont : 
+- =(§left_click)=>
+- =(§right_click)=>
+- =(§double_left_click)=>
+- =(§drag_and_drop)=>
 
 ### Comment remplir formula.cfg
 Dans formula.cfg, il faut donner une expression bien formée, qui sera l'expression de départ au lancement de l'application.  
