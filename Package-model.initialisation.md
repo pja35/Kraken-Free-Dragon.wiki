@@ -17,3 +17,10 @@ Par exemple les parenthèses sont unaires tout comme l'opérateur factoriel ( ! 
 
 ###SpecificationBinaire.java
 Une spécification binaire représente un opérateur qui s'applique sur deux expressions et est représentée par son nom (name), son symbole (symbol) et sa priorité (priority). La priorité d'un opérateur binaire le situe par rapport aux autres opérateurs et permet de construire l'arbre correctement. Par exemple l'opérateur plus a une priorité plus faible que l'opérateur fois car en mathématiques le fois l'emporte sur le plus. 
+
+###GenerGrammarRules.java
+Cette classe nous permet de générer automatiquement grammaire2.jj, à partir des opérateurs définis via operators.cfg et interprétés par grammaire1.jj.
+grammaire2.jj est la grammaire qui s'occupera de reconnaitre une expression bien formée. 
+
+###Main.java
+Le Main nous permet nous permet de lire le résultat de grammaire1.jj, et de le donner à GenerGrammarRules, ainsi que de remplir notre liste de configurations de règles.
