@@ -21,10 +21,7 @@ Par la suite une expression binaire pourra servir a construire d'autre expressio
 Le paramètre orientation d'une expression binaire à la même fonctionnalité que pour l'expression unaire. 
 Une expression binaire est formée de deux expressions séparé par un opérateur, les expressions peuvent être primaire, unaire ou même binaire.
 
-**ChoiceContextMenu:**
-
-
-
+**ChoiceContextMenu:** Lorsque l'on veut cliquer ou drag'n'drop sur une expression, il se peut qu'il y ai trop d'opération possible pour tout gérer avec la souris seulement. On définis donc ici le menu "pop-up" afin qu'il affiche des expressions et qu'il effectue des actions lors d'un clic sur chaque bouton.
 
 **Responsive:** Ce package contient également deux fichiers css nommée: cssSmall.fxml et cssLarge.fxml.
 Ces deux fichiers contiennent simplement le css de l'application. En fonction de la taille de l'écran de l'utilisateur, ou redimensionnement de la fenêtre, la feuille css correspondante est chargée par la fonction: 
