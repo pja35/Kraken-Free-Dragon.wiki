@@ -43,16 +43,16 @@ Cet objet représente une règle qui s'applique sur une arbre. Voici son fonctio
 Exemples d'application de règles : 
 
 Soit la règle n°1 : "1 + 1 => 2"
--L'application de 1 sur "1 + 1" donne "2".
--L'application de 1 sur "1 + 2" ne donne rien, car l'expression et le modèle d'entrée sont différents.
+- L'application de 1 sur "1 + 1" donne "2".
+- L'application de 1 sur "1 + 2" ne donne rien, car l'expression et le modèle d'entrée sont différents.
 
 Soit la règle n°2 : "A + A => 2 * A"
--L'application de 2 sur "1 + 1" donne "2 * 1", avec A = "1"
--L'application de 2 sur "(3 + 2) + (3 + 2)" donne "2 * (3 + 2)", avec A = "(3 + 2)"
--L'application de 2 sur "(3 + 2) + (4 + 9)" ne donne rien, car A ne peut pas être "(3 + 2)" et "(4 + 9)" à la fois
+- L'application de 2 sur "1 + 1" donne "2 * 1", avec A = "1"
+- L'application de 2 sur "(3 + 2) + (3 + 2)" donne "2 * (3 + 2)", avec A = "(3 + 2)"
+- L'application de 2 sur "(3 + 2) + (4 + 9)" ne donne rien, car A ne peut pas être "(3 + 2)" et "(4 + 9)" à la fois
 
 Soit la règle n°3 : "(A + B)*C => A*C + B*C"
--L'application de 3 sur "(9 + (4 + 3))*65" donne "9*65 + (4 + 3)*65" avec A = "9", B = "(4 + 3)" et C = "65"
+- L'application de 3 sur "(9 + (4 + 3))*65" donne "9*65 + (4 + 3)*65" avec A = "9", B = "(4 + 3)" et C = "65"
 
 Ces règles peuvent s'appliquer à partir de n'importe quel nœud de l'arbre, tant que l'expression issue de ce nœud correspond bien au modèle d'entrée de la règle.
 
