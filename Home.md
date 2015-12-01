@@ -10,4 +10,4 @@ Voici une liste de liens pour commencer :
 - [Je souhaite lire en détail sur son fonctionnement](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Fonctionnement-du-projet)
 - [Je souhaite savoir créer mes propres opérateurs, règles et expressions](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Comment-manipuler-le-programme-pour-cr%C3%A9er-ses-expressions)
 - [Je souhaite savoir comment implémenter le noyau de votre projet dans mes programmes](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Guide-de-d%C3%A9veloppement-d'une-impl%C3%A9mentation)
-- [Je souhaite vous contacter car j'ai d'autre questions](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Contact)
+- [Je souhaite vous contacter car j'ai d'autres questions](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Contact)
