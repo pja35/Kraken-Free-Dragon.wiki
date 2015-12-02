@@ -4,10 +4,10 @@ Pour tester un exemple, vous devez déterminer quel dossier `config/` lui corres
 
 Exemple : j'ai le programme tel qu'il est quand je le télécharge depuis git.
 
-1) Dans le dossier `FreeKraken/`, je renomme `config/` en `config_equation/`.
-2) Puis, je renomme `config_tic_tac_toe/` en `config/`.
-3) Enfin, je lance `./compile.sh`.
-4) Mon exemple est prêt à lancer, je démarre avec `./run.sh`
+1. Dans le dossier `FreeKraken/`, je renomme `config/` en `config_equation/`.
+2. Puis, je renomme `config_tic_tac_toe/` en `config/`.
+3. Enfin, je lance `./compile.sh`.
+4. Mon exemple est prêt à lancer, je démarre avec `./run.sh`
 
 Voici une liste des exemples disponibles : 
 
