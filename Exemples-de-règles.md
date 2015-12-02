@@ -1,4 +1,4 @@
-Voici une liste descriptive des quelques exemples présents dans le projet et comment les tester.
+Voici une liste descriptive des quelques exemples présents dans le projet et des consignes pour comment les tester.
 
 Pour tester un exemple, vous devez déterminer quel dossier `config/` lui correspond (exemple, `config_tic_tac_toe/` pour le morpion), et remplacer l'actuel dossier `config/` en renommant le dossier choisit en `config/`. Puis, recompiler le programme avec `./compile.sh` à la racine du projet.
 
