@@ -17,10 +17,10 @@ Si vous donnez le type binaire vous devez le faire suivre d'un unique symbole, t
 PLUS      binaire    "+"     3
 
 ### Comment remplir graphics.cfg
-Pour chaque opérateur déclaré dans operators.cfg, il doit exister une description de sa représentation graphique dans graphics.cfg. Reprenons l'exemple du PLUS. Dans graphics.cfg, on aura par exemple la ligne suivante : 
+Pour chaque opérateur unaire et binaire déclaré dans operators.cfg, il doit exister une description de sa représentation graphique dans graphics.cfg. Reprenons l'exemple du PLUS. Dans graphics.cfg, on aura par exemple la ligne suivante : 
 PLUS h "+" ""
 Selon que l'opérateur est défini en tant que binaire ou unaire, le(s) symbole(s) donné(s) se placera(ont) au milieu, avant, ou après l'expression. 
-Le h (respectivement le v) détermine le placement de l'opérateur vis à vis de l'expression, c'est à dire horizontal (resp. vertical). Voici un exemple pour le placement vertical : 
+Le h (respectivement le v) détermine le placement de l'opérateur vis à vis de l'expression, c'est à dire qu'il sera placé de façon horizontale (resp. verticale). Voici un exemple pour le placement vertical : 
 DIVIDE v "-" ""
 
 ### Comment remplir rules.cfg
@@ -29,7 +29,7 @@ Une règle se définie par une expression qui se transforme en une autre express
 Une expression générique peut s'écrire avec une lettre majuscule.
 A =(§left_click)=> A + 1  
 - L'opérateur =(§action)=> signifie que l'on remplace l'expression de gauche par celle de droite par le biais d'une certaine action.
-- L'opérateur <=(§action)=> signifie que l'on peut remplace l'expression de gauche par celle de droite par le biais d'une certaine action, ou l'inverse, c'est à dire qu'on peut remplacer celle de droite par celle de gauche par le biais de l'action décrite.
+- L'opérateur <=(§action)=> signifie que l'on peut remplace l'expression de gauche par celle de droite par le biais d'une certaine action, ou l'inverse, c'est à dire qu'on peut également remplacer celle de droite par celle de gauche par le biais de l'action décrite.
 
 Les actions possibles dans notre implémentation sont : 
 - (§left_click)
