@@ -1,6 +1,6 @@
 Qu'est ce que Kraken-Free-Dragon ?
 -
-Kraken-Free-Dragon est le résultat d'un projet d'un mois lors par une équipe de six étudiants en master. L'objectif a été de créer et rendre disponible en open source un clône de DragonBox, un jeu éducatif permettant la manipulations de formules mathématiques.
+Kraken-Free-Dragon est le résultat d'un projet d'un mois, par une équipe de six étudiants en master. L'objectif a été de créer et rendre disponible en open source un clône de DragonBox, un jeu éducatif permettant la manipulation de formules mathématiques.
 
 Quelles étaient les promesses de ce projet lors de son développement ?
 -
@@ -12,4 +12,4 @@ Tout le code est développé en Java. Notre équipe s'est principalement servie 
 
 Que faire avec ce Git ?
 -
-Ce git est sous licence libre et vous permet d'utiliser notre code pour quelque utilisation que ce soit. Si vous chercher à comprendre plus en détail notre projet pour en faire une nouvelle version, consultez les liens de la page suivante : [Home page](https://github.com/Demonagon/Kraken-Free-Dragon/wiki)
+Ce git est sous licence libre et vous permet d'utiliser notre code pour quelque utilisation que ce soit. Si vous cherchez à comprendre plus en détail notre projet pour en faire une nouvelle version, consultez les liens de la page suivante : [Home page](https://github.com/Demonagon/Kraken-Free-Dragon/wiki)
