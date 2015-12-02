@@ -14,7 +14,7 @@ Ces packages contiennent un code d'exemple d'implémentation qui pourra vous êt
 2) Implémenter une view.GraphicExpressionFactory
 -
 
-Cette interface décrit une factory qui génère les équivalents graphiques des expression Unaires, Primaires et Binaires. Si vous ne reconnaissez pas ces termes, je vous recommande la lecture de la page explicative du fonctionnement global du programme.
+Cette interface décrit une factory qui génère les équivalents graphiques des expressions Unaires, Primaires et Binaires. Si vous ne reconnaissez pas ces termes, je vous recommande la lecture de la page explicative du fonctionnement global du programme.
 En résumé, implémenter cette interface dans une classe qui sera capable de construire morceau par morceau la représentation graphique de la formule (dans notre implémentation, par le biais de Group de JavaFx).
 
 Voici les fonctions de l'interface : 
@@ -48,27 +48,27 @@ Il est important de ne garder qu'une seule instance de l'objet KrakenTree, celui
 -
 
 Si vous avez lu la page expliquant le fonctionnement du programme, vous savez qu'il est important que le noyau dispose d'un ensemble de règles.
-Pour ce faire, soyez assuré d'avoir utilisé l'un des fichiers scripts dans res/model/initialisation/
-Afin que la classe G2 soit bien compilée. Afin de lire les règles à partir d'un fichier texte, utiliser la fonction : 
+Pour ce faire, soyez assurés d'avoir utilisé l'un des fichiers scripts dans res/model/initialisation/
+Pour que la classe G2 soit bien compilée. Afin de lire les règles à partir d'un fichier texte, utiliser la fonction : 
 
 G2.readRules(new FileInputStream(new File("mesRègles.txt")));
 
 En remplaçant bien sûr le nom par le plus adéquat dans votre situation.
 
-Enfin, il vous faut initialiser l'état de la formule sous traitement contenue dans votre instance de l'objet KrakenTree. Pour se faire, utilisez la fonction : 
+Enfin, il vous faut initialiser l'état de la formule sous traitement contenue dans votre instance de l'objet KrakenTree. Pour ce faire, utilisez la fonction : 
 
 public void setRoot(Expression root);
 
-Vous pouvez utiliser un objet expression pré-initialisé, où par exemple (et c'est le cas dans notre implémentation) la lire depuis un autre fichier texte afin d'en laissez le soin à l'utilisateur. POur se faire, il faut réutiliser la classe G2 de la sorte : 
+Vous pouvez utiliser un objet expression pré-initialisé, où par exemple (et c'est le cas dans notre implémentation) la lire depuis un autre fichier texte afin d'en laissez le soin à l'utilisateur. Pour cela, il faut réutiliser la classe G2 de la sorte : 
 
 Expression expr = G2.readExpression(new FileInputStream(new File("maFormule.txt")));
 
 Cette expression peut directement être placée à la racine du KrakenTree.
 
-5) Intéragir avec la formule
+5) Interagir avec la formule
 -
 
-Si vousavez lu la page decrivant le fonctionnement du programme, vous saurez que l'on interagit avec la formule du Kraken-Free-Dragon grâce à des inputs prédéfinis.
+Si vous avez lu la page décrivant le fonctionnement du programme, vous saurez que l'on interagit avec la formule du Kraken-Free-Dragon grâce à des inputs prédéfinis.
 Ces inputs sont prédéfinis par l'implémentation et non par le moteur. Ce qui vous permet de définir autant de types d'inputs que vous voudrez.
 Ces types doivent cependant être consistants, puisqu'ils doivent être définis proprement dans les règles (voir la page décrivant la configuration des règles).
 
@@ -80,10 +80,10 @@ public static Pair<Expression, List<Rule>> processInput(String input_type, List<
 Contenues dans KrakenTree. Ces fonctions sont statiques et ne nécessitent donc pas de référence à l'objet KrakenTree.
 
 Ces fonctions prennent en paramètres : 
-- une chaîne de caractère décrivant le type l'action : dans notre implémentation cela peut-être "left_click", "right_click", etc.
-- Une liste des noeuds de l'arbre qui sont concernés par l'action. La première version de la fonction permet de na pas avoir à manipuler une liste lorsqu'un seul noeud est concerné.
+- une chaîne de caractère décrivant le type l'action : dans notre implémentation cela peut être "left_click", "right_click", etc.
+- Une liste des noeuds de l'arbre qui sont concernés par l'action. La première version de la fonction permet de ne pas avoir à manipuler une liste lorsqu'un seul noeud est concerné.
 
-Ces fonctions renvoient un objet de type Pair. Cette objet contient deux autres objets, qui sont : 
+Ces fonctions renvoient un objet de type Pair. Cet objet contient deux autres objets, qui sont : 
 - Le noeud racine sur lequel les règles s'appliquent
 - La liste des règles applicables à la racine
 
@@ -95,14 +95,14 @@ public void applicRule(Expression expression, Rule rule);
 
 En donnant en premier paramètre l'expression renvoyée dans l'objet Pair suivi en second paramètre de la règle choisie.
 
-Bien sûr, lorsque la fonction processInput renvoie plusieurs règles possibles, il est important de faire un choix. Ce choix est laissé aux soins de l'implémentation. Dans l'implémentation présentée sur ce Git, ce choix est transféré à l'utilisateur via l'affichage des règles possibles sous forme d'une liste. C'est ici que la fonction generateRuleExpression de GraphicExpressionFactory devient utile, nous permettant d'obtenir les équivalent graphiques des règles pour les afficher à l'écran.
+Bien sûr, lorsque la fonction processInput renvoie plusieurs règles possibles, il est important de faire un choix. Ce choix est laissé aux soins de l'implémentation. Dans l'implémentation présentée sur ce Git, ce choix est transféré à l'utilisateur via l'affichage des règles possibles sous forme d'une liste. C'est ici que la fonction generateRuleExpression de GraphicExpressionFactory devient utile, nous permettant d'obtenir les équivalents graphiques des règles pour les afficher à l'écran.
 
 6) Obtenir un affichage
 -
 
 Que vous choisissiez d'afficher votre formule dans une console, dans un fichier .xml ou dans une interface graphique, il est important de pouvoir obtenir un affichage correspondant à votre formule et de pouvoir l'actualiser au fur et à mesure des modifications.
 
-Pour générer un objet graphique correspondant à la formule contenue dans le KrakenTree, vous devez d'abord récuperer l'expression racine grâce à la fonction de KrakenTree : 
+Pour générer un objet graphique correspondant à la formule contenue dans le KrakenTree, vous devez d'abord récupérer l'expression racine grâce à la fonction de KrakenTree : 
 
 public Expression getRoot();
 
