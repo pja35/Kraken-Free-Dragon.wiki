@@ -58,6 +58,8 @@ Ces règles peuvent s'appliquer à partir de n'importe quel nœud de l'arbre, ta
 
 Enfin, il est important de noter que chaque règle est associée avec un type de règle : ce type est utile lors de l'utilisation de l'interface, pour départager, par exemple, quelle règle s'applique à la pression d'un clic gauche, ou d'un clic droit.
 
+Si vous souhaitez lire plus sur le fonctionnement de l'application d'une règle, lisez [ceci](https://github.com/Demonagon/Kraken-Free-Dragon/wiki/Fonctionnement-du-noyau-:-application-d'une-r%C3%A8gle) !
+
 La grammaire
 -
 
