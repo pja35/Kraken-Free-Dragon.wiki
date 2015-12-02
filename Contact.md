@@ -5,5 +5,8 @@ Mail du chef de projet : pacome.perrotin@gmail.com
 Mails des développeurs : 
 - scholmanon@hotmail.fr
 - K.kev542@laposte.net
+
+Mails des développeurs de la partie graphique : 
 - t.rambaldi13@gmail.com
 - nicolas@leotier.fr
+- flo.campanella@gmail.com
