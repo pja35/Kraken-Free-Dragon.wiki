@@ -3,7 +3,7 @@ Le dossier git dont vous disposez contient un logiciel prêt à l'utilisation. V
 1) Télécharger le programme
 -
 
-La première tâche est télécharger le programme depuis le fichier git. Pour cela, allez dans la partie "code" si vous n'y êtes pas déjà, puis appuyez sur "DOWNLOAD zip". Télécharger puis dézippez dans le dossier voulu.
+La première tâche est de télécharger le programme depuis le fichier git. Pour cela, allez dans la partie "code" si vous n'y êtes pas déjà, puis appuyez sur "DOWNLOAD zip". Télécharger puis dézippez dans le dossier voulu.
 
 2) Lancer le programme
 -
