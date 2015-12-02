@@ -1,4 +1,4 @@
-La compilation d'un programme est une action complexe que l'on exécute normalement qu'une seule fois avant de rendre disponible un logiciel.
+La compilation d'un programme est une action complexe que l'on exécute normalement une seule fois avant de rendre disponible un logiciel.
 
 Cependant, dans le cadre de Kraken-Free-Dragon, nous devons recompiler certaines parties du programme à chaque fois que le fichier des opérateurs (config/operators.cfg dans l'implémentation) est modifié.
 
@@ -16,4 +16,4 @@ Afin de créer des parseurs puissants, nous utilisons la librairie JavaCC.
 
 Celle-çi se contente de générer des fichiers .java correspondant au parseur.
 
-étant donné que nous sommes obligés de regénérer un parseur à chaque fois que le fichier de configuration est modifié, nous sommes contraints de recompiler ces .java en .class pour pouvoir ensuite les utiliser.
+Étant donné que nous sommes obligés de regénérer un parseur à chaque fois que le fichier de configuration est modifié, nous sommes contraints de recompiler ces .java en .class pour pouvoir ensuite les utiliser.
