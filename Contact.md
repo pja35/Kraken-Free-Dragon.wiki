@@ -6,3 +6,4 @@ Mails des développeurs :
 - scholmanon@hotmail.fr
 - K.kev542@laposte.net
 - t.rambaldi13@gmail.com
+- nicolas@leotier.fr
