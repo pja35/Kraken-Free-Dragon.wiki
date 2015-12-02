@@ -2,6 +2,8 @@ Bienvenue !
 -
 Bienvenue sur le Wiki du projet Kraken-Free-Dragon.
 
+[MOn lien.](www.google.com)
+
 Ce wiki constitue à la fois une présentation du projet ainsi qu'un tutoriel d'utilisation de notre programme.
 
 Voici une liste de liens pour commencer : 
