@@ -14,3 +14,4 @@ Voici une liste des exemples disponibles :
 - `config/` de base, le programme est paramétré pour vous montrer une équation que vous pouvez essayer de résoudre.
 - `config_simple/` contient un exemple très simple dans lequel vous pouvez cliquer sur a pour y rajouer + 1.
 - `config_tic_tac_toe/` vous permet de jouer au morpion ! cliquez sur "turn" puis "applic" puis "check" pour jouer un tour.
+- `config_sum/` permet de faire la somme de grand nombres. Attention, les nombres sont dans le mauvais sens !
