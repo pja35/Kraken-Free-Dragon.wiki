@@ -13,6 +13,7 @@ Kraken-Free-Dragon n'est pas un projet parfait. Parmi les fonctionnalités prév
 - For some reason config_simple/ will not allow for (a) as its starting formula; parenthesis seem buggy in this config
 
 ### Ajout
+- Se passer des .sh pour être plus lisible et plus portable.
 - Clique droit
 - Cibler points de départ et arrivée pour savoir quelle règle appliquer en DnD
 - History, Undo
