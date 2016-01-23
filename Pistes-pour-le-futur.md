@@ -19,7 +19,7 @@ Kraken-Free-Dragon n'est pas un projet parfait. Parmi les fonctionnalités prév
 - GUI Latex
 - Ajout de regle pendant jeu (théorèmes) avec marqueurs de controle pour la réinvoquer
 - visualisateur/editeur des règles courantes
-- invocation d'algorithmes de calcul
-- unify modulo AC
+- invocation d'algorithmes de calcul e.g. sagemath
+- unify modulo AC, i.e. rewriting done by CIME
 - just have n-ary?
 - keyboard enter formulae in current grammar for init or bothsides sum or...
