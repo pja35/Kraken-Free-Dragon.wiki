@@ -7,8 +7,18 @@ Kraken-Free-Dragon n'est pas un projet parfait. Parmi les fonctionnalités prév
 - Il serait intéressant également de revoir entièrement l'interface graphique, pour permettre une interface plus amicale. On pourrait penser à une apparence plus proche du jeu DragonBox.
 - Dans la même lignée, et dans le but de se rapprocher de DragonBox, il serait intéressant de permettre d'effectuer des règles en cascade ; l'exemple le plus simple étant le morpion, où jouer un tour demandait plus de trois ou quatre clics.
 
+
+### Petits bugs
+- Left click does not wait for release and thus preempts DnD
+- For some reason config_simple/ will not allow for (a) as its starting formula; parenthesis seem buggy in this config
+
 ### Ajout
+- Clique droit
+- Cibler points de départ et arrivée pour savoir quelle règle appliquer en DnD
 - GUI Latex
 - Ajout de regle pendant jeu (théorèmes) avec marqueurs de controle pour la réinvoquer
 - visualisateur/editeur des règles courantes
 - invocation d'algorithmes de calcul
+- unify modulo AC
+- just have n-ary?
+- keyboard enter formulae in current grammar for init or bothsides sum or...
