@@ -6,3 +6,8 @@ Kraken-Free-Dragon n'est pas un projet parfait. Parmi les fonctionnalités prév
 - Il serait bon de pouvoir créer des règles qui empêchent l'application d'autres règles. Dans l'exemple du morpion, la règle qui permet de confirmer la victoire arrive toujours en parallèle de celle qui ignore la victoire en temps normal ; il serait plus pertinent de pouvoir ignorer la seconde lorsque la première se propose en rajoutant des outils lors de la création des règles.
 - Il serait intéressant également de revoir entièrement l'interface graphique, pour permettre une interface plus amicale. On pourrait penser à une apparence plus proche du jeu DragonBox.
 - Dans la même lignée, et dans le but de se rapprocher de DragonBox, il serait intéressant de permettre d'effectuer des règles en cascade ; l'exemple le plus simple étant le morpion, où jouer un tour demandait plus de trois ou quatre clics.
+
+### Ajout
+- GUI Latex
+- Ajout de regle pendant jeu (théorèmes) avec marqueurs de controle pour la réinvoquer
+- visualisateur/editeur des règles courantes
