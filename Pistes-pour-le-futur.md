@@ -15,6 +15,7 @@ Kraken-Free-Dragon n'est pas un projet parfait. Parmi les fonctionnalités prév
 ### Ajout
 - Clique droit
 - Cibler points de départ et arrivée pour savoir quelle règle appliquer en DnD
+- History, Undo
 - GUI Latex
 - Ajout de regle pendant jeu (théorèmes) avec marqueurs de controle pour la réinvoquer
 - visualisateur/editeur des règles courantes
