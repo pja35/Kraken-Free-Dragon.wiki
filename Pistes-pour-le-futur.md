@@ -11,3 +11,4 @@ Kraken-Free-Dragon n'est pas un projet parfait. Parmi les fonctionnalités prév
 - GUI Latex
 - Ajout de regle pendant jeu (théorèmes) avec marqueurs de controle pour la réinvoquer
 - visualisateur/editeur des règles courantes
+- invocation d'algorithmes de calcul
