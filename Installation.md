@@ -46,7 +46,11 @@ Make sure it is java8.
 
 ## Troubleshoot
 
-If the graphics cause a runt-time error, use the `-Dprism.verbose=true` flag to get information on that. This could be a missing dependency. To locate the package that contains the missing file:
+If the graphics cause a runt-time error, use the `-Dprism.verbose=true` flag to get information on that. To set this flag in eclipse, place it in:
+
+    main.Main.java > Run as... > Run configurations > Arguments > VM arguments
+
+This could point to a missing dependency. To locate the ubuntu package that contains the missing file:
 
     sudo apt-get install apt-file
     apt-file update 
