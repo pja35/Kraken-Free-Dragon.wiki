@@ -18,17 +18,15 @@
 
 ## Install compiler tools
 
+    sudo add-apt-repository ppa:webupd8team/java
+    sudo apt-get update
+    sudo apt-get install oracle-java8-installer
     sudo apt-get install ant
     java -version
 
-Make sure it is java8. 
+Make sure it is java 8 SE from oracle, and not the open-jdk. To try with the open-jdk see next.  
 
-## Possibly: update gtk/jfx distribution
-
-    [sudo apt-get install gtk+3.0]
-    [sudo apt-get install libswt-gtk-3-java]
-    [sudo apt-get install libswt-gtk-3-java-gcj]
-    sudo apt-get install libopenjfx-jni
+## Possibly: 
 
 ## Compile
 
@@ -44,9 +42,16 @@ Make sure it is java8.
 
     ./run.sh
 
-## Troubleshoot
+## Troubleshooting the OpenJDK
 
-If the graphics cause a runt-time error, use the `-Dprism.verbose=true` flag to get information on that. To set this flag in eclipse, place it in:
+Try updating the gtk/jfx distribution
+
+    [sudo apt-get install gtk+3.0]
+    [sudo apt-get install libswt-gtk-3-java]
+    [sudo apt-get install libswt-gtk-3-java-gcj]
+    sudo apt-get install libopenjfx-jni
+
+If the graphics cause a rune-time error, use the `-Dprism.verbose=true` flag to get information on that. To set this flag in eclipse, place it in:
 
     main.Main.java > Run as... > Run configurations > Arguments > VM arguments
 
