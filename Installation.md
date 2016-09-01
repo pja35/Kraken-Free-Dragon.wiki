@@ -19,7 +19,9 @@
 ## Install compiler tools
 
     sudo apt-get install ant
+    java -version
 
+Make sure it is java8. 
 
 ## Possibly: update gtk/jfx distribution
 
@@ -34,26 +36,21 @@
     ant cleanall
     ant build
     
-Launch the parser generator
+## Launch the parser generator
 
-   ./compile.sh
+    ./compile.sh
 
-Launch the program
+## Launch the program
 
     ./run.sh
 
+## Troubleshoot
 
-1) Télécharger le programme
--
+If the graphics cause a runt-time error, use the `-Dprism.verbose=true` flag to get information on that. This could be a missing dependency. To locate the package that contains the missing file:
 
-La première tâche est de télécharger le programme depuis le fichier git. Pour cela, allez dans la partie "code" si vous n'y êtes pas déjà, puis appuyez sur "DOWNLOAD zip". Télécharger puis dézippez dans le dossier voulu.
+    sudo apt-get install apt-file
+    apt-file update 
+    apt-file search <missing file>
 
-2) Lancer le programme
--
+This will tell you what `<missing package>` to install, with a `sudo apt-get install <missing package>`.
 
-Afin de lancer le programme sous linux, vous pouvez simplement lancer le fichier run.sh dans une console.
-Ce programme utilise Ant Apache ; veillez donc bien à l'avoir installé.
-
-    sudo apt-get install ant
-
-Note : si le programme ne se lance pas, il est peut-être nécessaire de lancer le compile.sh avant le run.sh. Par ailleurs Java 8 est un prérequis. 
