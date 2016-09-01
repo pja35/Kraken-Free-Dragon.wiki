@@ -1,18 +1,34 @@
+# Install for Ubuntu 16.04 LTS
 
-## Unbuntu 16.04
+## Install git
 
-Install builder
+    sudo apt-get install git  
+    mkdir git  
+    git config --global user.name “alice”  
+    git config --global user.email alice@mail.com  
+    git config --global core.editor gedit  
+    git config --global merge.tool kdiff3  
+    git config --global credential.helper cache  
+    git config --global push.default simple  
+    git config --list  
+
+## Clone SXP
+
+    git clone https://github.com/pja35/Kraken-Free-Dragon.git  
+
+## Install compiler tools
 
     sudo apt-get install ant
 
-Update gtk/jfx distribution
+
+## Possibly: update gtk/jfx distribution
 
     [sudo apt-get install gtk+3.0]
     [sudo apt-get install libswt-gtk-3-java]
     [sudo apt-get install libswt-gtk-3-java-gcj]
     sudo apt-get install libopenjfx-jni
 
-Re-compile
+## Compile
 
     cd FreeKraken
     ant cleanall
