@@ -2,19 +2,18 @@ Notre projet comporte des fichiers de configurations permettant de créer ses pr
 Ces fichiers se trouvent dans le répertoire config.
 
 ### Comment remplir operators.cfg :
-Vous devez donner un nom à votre opérateur (en majuscules et composé de plus d'une lettre) puis, séparé par un espace, vous devez donner son type (primaire, unaire ou binaire, écrit comme cela).
+Vous devez donner le type de l'opérateur (Primaire, Unaire ou Binaire, écrit comme cela) puis, séparé par un espace, vous devez donner un nom à votre opérateur (en majuscules et composé de plus d'une lettre) .
+Si vous donnez le type Primaire vous devez le faire suivre d'une expression regulière commençant par un $.
 
-Si vous donnez le type primaire vous devez le faire suivre d'une expression regulière commençant par un $.
+Primaire LITTERAL $(["a"-"z"])+	
 
-LITTERAL      primaire    $(["a"-"z"])+	
+Si vous donnez le type Unaire vous devez le faire suivre d'un symbole gauche (si il existe) et d'un symbole droit (si il existe) écrit entre guillemets. Si le symbole est inexistant, écrire "". 
 
-Si vous donnez le type unaire vous devez le faire suivre d'un symbole gauche (si il existe) et d'un symbole droit (si il existe) écrit entre guillemets. Si le symbole est inexistant, écrire "". 
-
-SQRT      unaire    "sqrt"    ""
+Unaire SQRT "sqrt" ""
 
 Si vous donnez le type binaire vous devez le faire suivre d'un unique symbole, toujours entre guillemets, puis d'un nombre qui determinera la priorité de l'opérateur.  
 
-PLUS      binaire    "+"     3
+Binaire PLUS "+" 3
 
 ### Comment remplir graphics.cfg
 Pour chaque opérateur unaire et binaire déclaré dans operators.cfg, il doit exister une description de sa représentation graphique dans graphics.cfg. Reprenons l'exemple du PLUS. Dans graphics.cfg, on aura par exemple la ligne suivante : 
