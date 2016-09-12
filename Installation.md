@@ -12,7 +12,7 @@
     git config --global push.default simple  
     git config --list  
 
-## Clone SXP
+## Clone
 
     git clone https://github.com/pja35/Kraken-Free-Dragon.git  
 
@@ -21,26 +21,10 @@
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
     sudo apt-get install oracle-java8-installer
-    sudo apt-get install ant
     java -version
 
 Make sure it is java 8 SE from oracle, and not the open-jdk. To try with the open-jdk see next.  
 
-## Possibly: 
-
-## Compile
-
-    cd FreeKraken
-    ant cleanall
-    ant build
-    
-## Launch the parser generator
-
-    ./compile.sh
-
-## Launch the program
-
-    ./run.sh
 
 ## Troubleshooting the OpenJDK
 
